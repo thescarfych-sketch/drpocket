@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Pocket - Контроль диабета</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <svg viewBox="0 0 100 120" width="40" height="48" xmlns="http://www.w3.org/2000/svg" style="margin-right: 10px;">
+                <path d="M10,10 L90,10 L90,85 L50,115 L10,85 Z" fill="#212844" />
+                <path d="M50,95 L20,65 A21.21,21.21 0 0,1 50,35 A21.21,21.21 0 0,1 80,65 Z" stroke="#F0E8D5" stroke-width="12" fill="none" stroke-linejoin="miter"/>
+                <path d="M50,25 Q65,50 65,65 A15,15 0 0,1 35,65 Q35,50 50,25 Z" fill="#7892b5" opacity="0.85"/>
+            </svg>
+            Dr.Pocket
+        </div>
+        <div class="nav-links">
+            <a href="#hero">Главная</a>
+            <a href="#value">О нас</a>
+            <a href="#calculator">Калькулятор</a>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="fade-in">Контроль диабета<br>в одном приложении</h1>
+                <p class="fade-in-delay">Умный помощник для людей с диабетом 1 и 2 типа</p>
+            </div>
+            <div class="hero-right fade-in-delay">
+                <svg viewBox="0 0 100 120" class="hero-logo" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10,10 L90,10 L90,85 L50,115 L10,85 Z" fill="#212844" class="logo-shield"/>
+                    <path d="M50,95 L20,65 A21.21,21.21 0 0,1 50,35 A21.21,21.21 0 0,1 80,65 Z" stroke="#F0E8D5" stroke-width="12" fill="none" stroke-linejoin="miter" class="logo-heart"/>
+                    <path d="M50,25 Q65,50 65,65 A15,15 0 0,1 35,65 Q35,50 50,25 Z" fill="#7892b5" opacity="0.85" class="logo-drop"/>
+                </svg>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stats fade-in-delay-2">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number">12.7М</div>
+                    <div class="stat-label">пациентов в РФ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number">0.5-0.8%</div>
+                    <div class="stat-label">снижение HbA1c</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <div class="stat-number">30%</div>
+                    <div class="stat-label">меньше осложнений</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="value" class="value-section">
+        <h2 class="fade-up">Ценностное предложение</h2>
+        <div class="value-grid">
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                        <circle cx="9" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="12" cy="10" r="1" fill="currentColor"/>
+                        <circle cx="15" cy="10" r="1" fill="currentColor"/>
+                        <path d="M8 14c.5 1 1.5 2 4 2s3.5-1 4-2"/>
+                    </svg>
+                </div>
+                <h3>Интеллектуальный анализ</h3>
+                <p>ИИ автоматически считает КБЖУ по фото блюда</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        <circle cx="12" cy="12" r="1" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Непрерывный мониторинг</h3>
+                <p>Интеграция с CGM и глюкометрами в реальном времени</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <path d="M9 9h6M9 12h6M9 15h4"/>
+                        <circle cx="7" cy="9" r="0.5" fill="currentColor"/>
+                        <circle cx="7" cy="12" r="0.5" fill="currentColor"/>
+                        <circle cx="7" cy="15" r="0.5" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Персонализированный расчет</h3>
+                <p>Рекомендации по дозам с учетом ХЕ, БЖЕ и времени суток</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/>
+                        <path d="M13 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2"/>
+                        <path d="M7 7h10"/>
+                        <rect x="6" y="13" width="12" height="9" rx="1"/>
+                        <path d="M9 16h6M9 19h4"/>
+                    </svg>
+                </div>
+                <h3>База рецептов</h3>
+                <p>Адаптированные блюда для российского рациона</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Снижение рисков</h3>
+                <p>Минимизация осложнений и госпитализаций</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                        <circle cx="12" cy="12" r="1" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Экономия</h3>
+                <p>До 147.6 тыс. руб. в год на лечение осложнений</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="calculator-section">
+        <h2>Калькулятор дозы инсулина</h2>
+        <div class="calculator">
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label>Текущий уровень глюкозы (ммоль/л)</label>
+                    <input type="number" id="currentGlucose" step="0.1" placeholder="5.5">
+                </div>
+                <div class="calc-input-group">
+                    <label>Целевой уровень глюкозы (ммоль/л)</label>
+                    <input type="number" id="targetGlucose" step="0.1" value="5.5">
+                </div>
+            </div>
+
+            <div class="section-title">Выберите продукт из базы</div>
+            <div class="calc-input-group">
+                <label>Поиск продукта</label>
+                <input type="text" id="foodSearch" placeholder="Начните вводить название..." oninput="searchFood()">
+                <div id="foodResults" class="food-results"></div>
+            </div>
+
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label>Масса порции (г)</label>
+                    <input type="number" id="portion" step="1" placeholder="100" oninput="updateNutrients()">
+                </div>
+            </div>
+
+            <div class="section-title">Состав блюда</div>
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label>Углеводы (г)</label>
+                    <input type="number" id="carbs" step="0.1" placeholder="48" oninput="calculateXE()">
+                </div>
+            </div>
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label>Белки (г)</label>
+                    <input type="number" id="protein" step="0.1" placeholder="15" oninput="calculateBZE()">
+                </div>
+                <div class="calc-input-group">
+                    <label>Жиры (г)</label>
+                    <input type="number" id="fat" step="0.1" placeholder="10" oninput="calculateBZE()">
+                </div>
+            </div>
+
+            <div class="calc-display">
+                <div class="calc-result-item">
+                    <span>ХЕ:</span>
+                    <span id="xeDisplay">0</span>
+                </div>
+                <div class="calc-result-item">
+                    <span>БЖЕ:</span>
+                    <span id="bzeDisplay">0</span>
+                </div>
+            </div>
+
+            <div class="section-title">Индивидуальные коэффициенты</div>
+            <div class="calc-row">
+                <div class="calc-input-group">
+                    <label>Углеводный коэффициент (ед. на 1 ХЕ)</label>
+                    <input type="number" id="carbRatio" step="0.1" value="1.5">
+                </div>
+                <div class="calc-input-group">
+                    <label>Коэффициент чувствительности (ммоль/л на 1 ед.)</label>
+                    <input type="number" id="sensitivity" step="0.1" value="2.5">
+                </div>
+            </div>
+
+            <button class="calc-button" onclick="calculateInsulin()">Рассчитать дозу</button>
+            <div id="result" class="result"></div>
+
+            <div class="ai-assistant">
+                <div class="section-title">ИИ-помощник</div>
+                <div class="chat-container">
+                    <div id="chatMessages" class="chat-messages"></div>
+                    <div class="chat-input-group">
+                        <input type="text" id="chatInput" placeholder="Задайте вопрос о диабете, питании или дозировке..." onkeypress="if(event.key==='Enter') sendMessage()">
+                        <button onclick="sendMessage()" class="send-button">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Dr.Pocket © 2026 | Цифровое здоровье для людей с диабетом</p>
+            <a href="https://t.me/dr_pocket" target="_blank" class="telegram-link" title="Наш Telegram">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.008-1.252-.241-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.099.155.232.171.326.016.094.036.308.02.475z"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
